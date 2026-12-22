@@ -194,7 +194,7 @@ const FALLBACK_DATA = {
   contact: {
     heading: "Let's build scalable software together.",
     subtext: 'Open to discussing .NET Full-Stack engineering roles, enterprise backend architecture, or collaboration opportunities.',
-    footerNote: '© 2026 Tamilselvan G · Chennai, India · Built with HTML, CSS, JS & JSON.'
+    footerNote: '© 2026 Tamilselvan G · Chennai, India'
   }
 };
 
