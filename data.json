@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "pageTitle": "Tamilselvan G — .NET Full-Stack Software Engineer",
+    "description": "Portfolio of Tamilselvan G, Software Engineer and .NET Full-Stack Developer with 5+ years of experience in C#, ASP.NET Core Web API, Angular, SQL Server, and Azure Cosmos DB.",
+    "accentColor": "#2563eb"
+  },
+  "profile": {
+    "name": "Tamilselvan G",
+    "initials": "TG",
+    "role": "Software Engineer · .NET Developer",
+    "headline": "Full-stack .NET developer with 5+ years of experience building scalable cloud, fintech, and e-commerce applications.",
+    "shortBio": "Detail-oriented Software Engineer specializing in C#, ASP.NET Core Web API, Angular, SQL Server, and Azure cloud services. Proven track record of delivering high-volume compliance portals, lending platforms, and multi-brand retail systems on time.",
+    "location": "Chennai - 600087, India",
+    "email": "tamilgunalan1999@gmail.com",
+    "phone": "+91 8148946201",
+    "availability": {
+      "show": true,
+      "text": "Software Engineer at Cognizant · Chennai"
+    },
+    "resumeUrl": "./assets/Tamilselvan_G_Resume.pdf",
+    "socials": [
+      {
+        "platform": "Email",
+        "label": "tamilgunalan1999@gmail.com",
+        "url": "mailto:tamilgunalan1999@gmail.com"
+      },
+      {
+        "platform": "Phone",
+        "label": "+91 8148946201",
+        "url": "tel:+918148946201"
+      },
+      {
+        "platform": "LinkedIn",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "platform": "GitHub",
+        "label": "github.com/TamilGITvs123",
+        "url": "https://github.com/TamilGITvs123"
+      }
+    ],
+    "stats": [
+      {
+        "value": "5+ Yrs",
+        "label": ".NET Full-Stack Experience"
+      },
+      {
+        "value": "6+",
+        "label": "Enterprise Portals Delivered"
+      },
+      {
+        "value": ".NET & Azure",
+        "label": "Core Cloud Ecosystem"
+      }
+    ]
+  },
+  "about": {
+    "paragraphs": [
+      "I am a detail-oriented and dedicated Full-Stack .NET Developer with 5+ years of experience designing, building, and scaling enterprise web applications across global compliance, fintech lending, and e-commerce domains.",
+      "Currently working as a Software Engineer at Cognizant Technology Solutions, I build cloud-native portals using ASP.NET Core Web API, Angular, Azure Cosmos DB, Azure Service Bus, and Apigee. Previously, as Deputy Project Manager at Novac Technology Solutions, I architected high-transaction backend systems, optimized SQL Server databases, and led cross-functional engineering delivery.",
+      "I thrive on solving complex backend performance challenges, integrating secure third-party payment and KYC ecosystems, and collaborating across Agile teams to ship dependable software."
+    ],
+    "quickFacts": [
+      {
+        "label": "Current Role",
+        "value": "Software Engineer @ Cognizant"
+      },
+      {
+        "label": "Experience",
+        "value": "5+ Years (Since Nov 2020)"
+      },
+      {
+        "label": "Core Stack",
+        "value": "C#, ASP.NET Core, Angular, SQL & Azure"
+      },
+      {
+        "label": "Location",
+        "value": "Chennai - 600087, India"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "category": "Languages, .NET & ORM",
+      "items": [
+        "C#",
+        "ASP.NET Core Web API",
+        "ASP.NET WebForms",
+        "ADO.NET",
+        "Dapper",
+        "Entity Framework Core",
+        "RESTful Web Services",
+        "WCF Services",
+        "Windows Services"
+      ]
+    },
+    {
+      "category": "Frontend Development",
+      "items": [
+        "Angular",
+        "JavaScript",
+        "jQuery",
+        "HTML5",
+        "CSS3",
+        "WebRTC"
+      ]
+    },
+    {
+      "category": "Databases & Caching",
+      "items": [
+        "SQL Server (SQL & T-SQL)",
+        "Azure Cosmos DB",
+        "Redis Cache",
+        "Database Design",
+        "Query & Performance Optimization"
+      ]
+    },
+    {
+      "category": "Cloud, DevOps & Agile",
+      "items": [
+        "Azure Service Bus",
+        "AKS (Basics)",
+        "Apigee API Management",
+        "IIS Web Server",
+        "Jenkins (CI/CD)",
+        "Azure DevOps",
+        "GitHub & Bitbucket",
+        "Jira & Agile Scrum"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "UPS — Global Customer Compliance Portal (GCS)",
+      "type": "Cloud Compliance Portal",
+      "year": "Cognizant · 2026",
+      "description": "Enterprise GCS portal engineered to manage customer compliance workflows, high-volume data synchronization, and automated reporting for UPS.",
+      "highlights": [
+        "Implemented Azure Service Bus messaging to handle asynchronous report execution and high-volume uploading modules.",
+        "Migrated large-scale legacy compliance datasets to Azure Cosmos DB for fast, scalable querying.",
+        "Modernized legacy compliance letter generation using Angular client-side PDF libraries."
+      ],
+      "techStack": [
+        "ASP.NET Core Web API",
+        "Angular",
+        "Azure Cosmos DB",
+        "Azure Service Bus",
+        "SQL Server",
+        "Apigee"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "title": "SCCLMF — Shriram Credit Lending Platform",
+      "type": "Fintech & Lending",
+      "year": "Novac",
+      "description": "Digital lending platform for Shriram Credit Company enabling seamless loan processing against mutual funds and equity shares.",
+      "highlights": [
+        "Integrated third-party KYC verification APIs (Karza, DigiLocker) and mutual fund portfolio processing to dynamically calculate loan eligibility.",
+        "Built high-throughput financial report generation engines powered by multithreading and Windows Services."
+      ],
+      "techStack": [
+        "ASP.NET Core Web API",
+        "ASP.NET",
+        "Dapper",
+        "SQL Server",
+        "Windows Service",
+        "JavaScript",
+        "jQuery",
+        "HTML & CSS"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "title": "E-Commerce & Retail Suite (Floral Market, AutoTarun, Q2S, Brand Store)",
+      "type": "E-Commerce & Multi-Store Retail",
+      "year": "Novac",
+      "description": "End-to-end e-commerce portals and retail platforms powering online storefronts across flowers, groceries, and vehicle parts.",
+      "highlights": [
+        "Implemented JWT authorization, third-party payment gateways (Razorpay, CCAvenue, TotalProcessing), and webhooks for secure transactions.",
+        "Synchronized product listings, orders, and invoices between e-commerce portals and Kazito Retail via RESTful Web APIs.",
+        "Boosted site performance with Redis caching, applied technical SEO enhancements, and built live bidding broadcasts using WebRTC.",
+        "Coordinated development team tasks to ensure on-time, high-quality releases."
+      ],
+      "techStack": [
+        "ASP.NET Core Web API",
+        "ASP.NET",
+        "WCF Service",
+        "Windows Service",
+        "SQL Server",
+        "Redis",
+        "WebRTC",
+        "JWT"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Software Engineer",
+      "company": "Cognizant Technology Solutions",
+      "location": "Chennai, India",
+      "period": "January 2026 — Present",
+      "summary": "Building and scaling cloud-native enterprise compliance applications on .NET, Angular, and Microsoft Azure.",
+      "highlights": [
+        "Built and scaled a cloud-native Compliance Portal using ASP.NET Core Web API and Angular.",
+        "Utilized Azure Cosmos DB to manage, query, and scale complex, unstructured datasets.",
+        "Integrated Apigee API gateway to securely orchestrate and sync high-volume, user-uploaded data."
+      ]
+    },
+    {
+      "role": "Deputy Project Manager",
+      "company": "Novac Technology Solutions",
+      "location": "Chennai, India",
+      "period": "November 2020 — January 2026",
+      "summary": "Led backend architecture, third-party fintech/payment integrations, and cross-team delivery for e-commerce and lending platforms.",
+      "highlights": [
+        "Built and maintained scalable backend services for high-traffic e-commerce and lending platforms.",
+        "Designed and optimized SQL Server databases and T-SQL queries to handle high-volume transactions with fast response times.",
+        "Integrated major payment gateways (Razorpay, CCAvenue, TotalProcessing), logistics providers, and fintech KYC APIs (Karza, DigiLocker).",
+        "Secured sensitive payment and customer data through encryption standards and regular security audits."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Engineering (ECE)",
+      "institution": "Panimalar Engineering College, Chennai",
+      "period": "2016 — 2020",
+      "details": "Grade: 85% — Electronics and Communication Engineering."
+    }
+  ],
+  "highlightsSectionTitle": "Key Highlights & Domain Impact",
+  "certifications": [
+    {
+      "title": "Cloud-Native Migration & Compliance Architecture",
+      "issuer": "Cognizant · Azure Cosmos DB, Service Bus & Apigee",
+      "year": "2026",
+      "credentialUrl": ""
+    },
+    {
+      "title": "Fintech KYC & Payment Gateway Security Integration",
+      "issuer": "Razorpay, CCAvenue, TotalProcessing, Karza & DigiLocker",
+      "year": "2020 — 2026",
+      "credentialUrl": ""
+    },
+    {
+      "title": "Engineering Leadership & Cross-Team Delivery",
+      "issuer": "Deputy Project Manager · Novac Technology Solutions",
+      "year": "5+ Years",
+      "credentialUrl": ""
+    }
+  ],
+  "contact": {
+    "heading": "Let's build scalable software together.",
+    "subtext": "Open to discussing .NET Full-Stack engineering roles, enterprise backend architecture, or collaboration opportunities.",
+    "footerNote": "© 2026 Tamilselvan G · Chennai, India · Built with HTML, CSS, JS & JSON."
+  }
+}

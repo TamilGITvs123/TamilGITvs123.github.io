@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tamilselvan G — Software Engineer</title>
+  <meta name="description" content="Portfolio of Tamilselvan G, Software Engineer specializing in .NET and scalable web applications." />
+
+  <!-- Crisp Minimalist Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Optional notice shown ONLY if opened via file:// where browser CORS blocks reading local data.json -->
+  <div id="local-file-banner" class="local-banner" hidden>
+    <div class="container local-banner-inner">
+      <span>
+        <strong>Local File Mode:</strong> Browsers block auto-reloading <code>data.json</code> on <code>file://</code>. Run <code>start-preview.bat</code> for live reload, or test your edited <code>data.json</code> directly:
+      </span>
+      <div class="local-banner-actions">
+        <label class="btn-banner" for="json-file-picker">Load data.json</label>
+        <input type="file" id="json-file-picker" accept=".json,application/json" hidden />
+        <button type="button" id="dismiss-banner" class="btn-banner-close" aria-label="Dismiss notice">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimalist Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark" id="nav-initials">TG</span>
+        <span class="brand-name" id="nav-name">Tamilselvan G</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Highlights</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#" id="nav-resume-btn" class="btn btn-sm btn-outline" target="_blank" rel="noopener">Resume &nearr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-inner">
+        <div class="availability-pill" id="hero-availability" hidden>
+          <span class="status-dot"></span>
+          <span id="hero-availability-text">Open to Opportunities</span>
+        </div>
+
+        <p class="hero-eyebrow">Hello, I'm <span id="hero-name">Tamilselvan G</span> &mdash; <span id="hero-role">Software Engineer</span></p>
+        <h1 class="hero-headline" id="hero-headline">
+          Building reliable, scalable enterprise applications with the .NET ecosystem.
+        </h1>
+        <p class="hero-bio" id="hero-bio"></p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#" id="hero-resume-btn" class="btn btn-secondary" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch &rarr;</a>
+        </div>
+
+        <div class="hero-socials" id="hero-socials"></div>
+
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+    </section>
+
+    <!-- 01 / About Me -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01 / ABOUT</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-prose" id="about-paragraphs"></div>
+          <aside class="about-card" id="about-facts"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Skills & Tech Stack -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02 / CAPABILITIES</span>
+          <h2 class="section-title">Skills &amp; Tech Stack</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 03 / Projects Showcase -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03 / SELECTED WORK</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04 / Work Experience & Education -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04 / JOURNEY</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="journey-layout">
+          <div>
+            <h3 class="subsection-heading">Work Experience</h3>
+            <div class="timeline" id="experience-list"></div>
+          </div>
+
+          <div>
+            <h3 class="subsection-heading">Education</h3>
+            <div class="education-list" id="education-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Highlights & Credentials -->
+    <section id="certifications" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05 / HIGHLIGHTS</span>
+          <h2 class="section-title" id="highlights-section-title">Key Highlights &amp; Credentials</h2>
+        </div>
+
+        <div class="certs-grid" id="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- 06 / Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <span class="section-index">06 / CONTACT</span>
+          <h2 class="contact-title" id="contact-heading">Let's build something reliable together.</h2>
+          <p class="contact-subtext" id="contact-subtext"></p>
+
+          <div class="contact-actions">
+            <a href="mailto:" id="contact-email-btn" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              Send an Email
+            </a>
+            <button type="button" id="copy-email-btn" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+            <a href="#" id="contact-resume-btn" class="btn btn-outline" target="_blank" rel="noopener">Resume PDF &nearr;</a>
+          </div>
+
+          <div class="contact-meta" id="contact-meta"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-note">Designed &amp; built by Tamilselvan G.</p>
+      <div class="footer-links" id="footer-socials"></div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
